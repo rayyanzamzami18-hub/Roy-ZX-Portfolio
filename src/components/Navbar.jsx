@@ -55,17 +55,18 @@ function Navbar() {
   return (
     <header className="navbar">
 
-      {/* BRAND / LOGO */}
       <a href="#home" className="navbar-brand" aria-label="Roy ZX Home">
-        <div className="brand-symbol">
-          <span>RZ</span>
-        </div>
+  <img
+    src="/favicon.png"
+    alt="Roy ZX Logo"
+    className="brand-logo-image"
+  />
 
-        <span className="brand-text">
-          <strong>ROY ZX</strong>
-          <small>PERSONAL DIGITAL SPACE</small>
-        </span>
-      </a>
+  <span className="brand-text">
+    <strong>ROY ZX</strong>
+    <small>PERSONAL DIGITAL SPACE</small>
+  </span>
+</a>
 
       {/* MOBILE MENU BUTTON */}
       <button
