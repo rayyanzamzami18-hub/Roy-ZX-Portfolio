@@ -3,7 +3,7 @@ import { useCallback, useState } from 'react'
 
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import About from './components/about'
+import About from './components/About'
 import Skills from './components/Skills'
 import Certificate from './components/Certificate'
 import Projects from './components/Projects'
