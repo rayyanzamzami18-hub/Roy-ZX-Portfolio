@@ -79,8 +79,7 @@ function Certificate() {
             </span>
 
             <h3>
-              Dasar Web
-              <span> Development.</span>
+              Dasar <span>Web Development</span>
             </h3>
 
             <p className="certificate-description">

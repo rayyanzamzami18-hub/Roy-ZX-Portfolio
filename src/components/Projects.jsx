@@ -4,14 +4,28 @@ import { createPortal } from 'react-dom'
 
 const projectCategories = [
   {
-    id: 'diniyyah',
-    number: '01',
-    title: 'DINIYYAH',
-    subtitle: 'Religious studies & assignments',
-    description: 'Dokumentasi tugas dan kegiatan pembelajaran diniyyah.',
-    icon: '◈',
-    projects: [],
-  },
+  id: 'diniyyah',
+  number: '01',
+  title: 'DINIYYAH',
+  subtitle: 'Religious studies & assignments',
+  description: 'Dokumentasi tugas dan kegiatan pembelajaran diniyyah.',
+  icon: '◈',
+  projects: [
+    {
+      id: 'diniyyah-01',
+      title: 'Video setoran Juz 28',
+      type: 'VIDEO ASSIGNMENT',
+      description:
+        'Dokumentasi video tugas pembelajaran diniyyah.',
+      technologies: [],
+      video:
+        'https://drive.google.com/file/d/1vAaGwDHtz1Yi4s4zeacdEvLTyauOx_Lx/preview',
+      image: '',
+      link:
+        'https://drive.google.com/file/d/1vAaGwDHtz1Yi4s4zeacdEvLTyauOx_Lx/view',
+    },
+  ],
+},
   {
     id: 'english',
     number: '02',

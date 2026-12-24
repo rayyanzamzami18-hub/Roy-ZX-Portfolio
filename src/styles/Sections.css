@@ -3634,6 +3634,7 @@ padding: 22px 24px;
 }
 
 
+
 /* =========================================
    CERTIFICATE SECTION
 ========================================= */
@@ -3687,15 +3688,21 @@ padding: 22px 24px;
   margin: 0 auto;
 }
 
+/* =========================================
+   CERTIFICATE CONTENT LAYOUT
+========================================= */
+
 .certificate-content {
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
-  align-items: center;
+  align-items: start;
   gap: 75px;
-  margin-top: 75px;
+  margin-top: 55px;
 }
 
-/* LEFT VISUAL */
+/* =========================================
+   LEFT VISUAL
+========================================= */
 
 .certificate-visual {
   min-width: 0;
@@ -3714,7 +3721,7 @@ padding: 22px 24px;
 }
 
 .certificate-visual-header {
-  margin-bottom: 22px;
+  margin-bottom: 12px;
 }
 
 .certificate-live-dot {
@@ -3792,6 +3799,10 @@ padding: 22px 24px;
   border-width: 0 2px 2px 0;
 }
 
+/* =========================================
+   CERTIFICATE IMAGE
+========================================= */
+
 .certificate-image-wrapper {
   position: relative;
   overflow: hidden;
@@ -3810,35 +3821,41 @@ padding: 22px 24px;
   transform: scale(1.025);
 }
 
+/* DEFAULT: SLIGHTLY DARK */
+
 .certificate-image-overlay {
   position: absolute;
   inset: 0;
   display: flex;
   justify-content: center;
   align-items: center;
-  background: rgba(3, 12, 22, 0.68);
-  opacity: 0;
-  transition: opacity 0.35s ease;
+  background: rgba(3, 12, 22, 0.28);
+  opacity: 1;
+  transition: opacity 0.4s ease;
 }
 
 .certificate-image-overlay span {
   padding: 12px 20px;
-  border: 1px solid var(--cyan);
+  border: 1px solid rgba(99, 232, 222, 0.65);
   color: var(--cyan);
   font-family: monospace;
   font-size: 12px;
   letter-spacing: 2px;
 }
 
+/* HOVER: CLEAR IMAGE */
+
 .certificate-frame:hover .certificate-image-overlay {
-  opacity: 1;
+  opacity: 0;
 }
 
 .certificate-visual-footer {
   margin-top: 20px;
 }
 
-/* RIGHT DETAILS */
+/* =========================================
+   RIGHT DETAILS
+========================================= */
 
 .certificate-details {
   min-width: 0;
@@ -3863,10 +3880,13 @@ padding: 22px 24px;
   margin-bottom: 14px;
 }
 
+/* TITLE: MY CERTIFICATE */
+
 .certificate-details h3 {
   color: var(--white);
-  font-size: clamp(30px, 3.5vw, 48px);
-  line-height: 1.15;
+  font-size: clamp(28px, 3.2vw, 44px);
+  line-height: 1.2;
+  white-space: nowrap;
   margin: 0 0 24px;
 }
 
@@ -3892,7 +3912,9 @@ padding: 22px 24px;
   );
 }
 
-/* RECIPIENT */
+/* =========================================
+   RECIPIENT
+========================================= */
 
 .certificate-recipient {
   display: flex;
@@ -3915,7 +3937,9 @@ padding: 22px 24px;
   font-weight: 600;
 }
 
-/* INFORMATION GRID */
+/* =========================================
+   INFORMATION GRID
+========================================= */
 
 .certificate-information {
   display: grid;
@@ -3937,7 +3961,9 @@ padding: 22px 24px;
   overflow-wrap: anywhere;
 }
 
-/* BUTTON */
+/* =========================================
+   VIEW CERTIFICATE BUTTON
+========================================= */
 
 .certificate-view-button {
   display: inline-flex;
@@ -3968,7 +3994,9 @@ padding: 22px 24px;
   font-size: 19px;
 }
 
-/* FOOTERS */
+/* =========================================
+   FOOTERS
+========================================= */
 
 .certificate-bottom-label,
 .certificate-section-footer {
@@ -3992,7 +4020,19 @@ padding: 22px 24px;
   border-top: 1px solid rgba(99, 232, 222, 0.15);
 }
 
-/* RESPONSIVE */
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .certificate-content {
+    gap: 45px;
+  }
+
+  .certificate-details h3 {
+    font-size: clamp(27px, 3.5vw, 38px);
+  }
+}
 
 @media (max-width: 950px) {
   .certificate-content {
@@ -4011,6 +4051,10 @@ padding: 22px 24px;
     width: 100%;
     margin: 0 auto;
   }
+
+  .certificate-details h3 {
+    white-space: normal;
+  }
 }
 
 @media (max-width: 600px) {
@@ -4027,6 +4071,10 @@ padding: 22px 24px;
     padding: 10px;
   }
 
+  .certificate-details h3 {
+    font-size: clamp(25px, 7vw, 34px);
+  }
+
   .certificate-information {
     grid-template-columns: 1fr;
     gap: 20px;
@@ -4041,7 +4089,17 @@ padding: 22px 24px;
   .certificate-view-button {
     width: 100%;
   }
+
+  .certificate-visual-header,
+  .certificate-visual-footer {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
 }
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
 
 @media (prefers-reduced-motion: reduce) {
   .certificate-image,

@@ -28,7 +28,7 @@ const skills = [
   {
     name: 'React',
     category: 'FRONT-END LIBRARY',
-    percentage: 65,
+    percentage: 75,
     logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg',
   },
   {
@@ -47,8 +47,8 @@ const skills = [
   {
     name: 'English',
     category: 'LANGUAGE',
-    percentage: 75,
-    customLogo: 'EN',
+    percentage: 85,
+    customLogo: 'ENG',
   },
   {
     name: 'Maaddatud Diin',
@@ -60,8 +60,8 @@ const skills = [
   {
     name: 'Arabic',
     category: 'LANGUAGE',
-    percentage: 70,
-    customLogo: ['الـ', 'عربية'],
+    percentage: 95,
+    customLogo: [ 'عربية  '],
     logoType: 'arabic',
   },
 ]

@@ -42,18 +42,10 @@ function TerminalIntro({ onComplete }) {
 
   return (
     <div className={`rzx-intro ${exiting ? 'intro-exiting' : ''}`}>
-
       <div className="intro-background-grid" />
       <div className="intro-background-glow" />
 
       <div className="intro-content">
-
-        {/* BRAND */}
-        <div className="intro-brand">
-          <span className="intro-brand-mark">RZX</span>
-          <span>ROY ZX / DIGITAL EXPERIENCE</span>
-        </div>
-
         {/* MAIN TITLE */}
         <div className="intro-main">
           <div className="intro-eyebrow">
@@ -92,7 +84,6 @@ function TerminalIntro({ onComplete }) {
           <span>DESIGNED & DEVELOPED BY ROY ZX</span>
           <span>EST. 2026</span>
         </div>
-
       </div>
 
       {/* SKIP */}
@@ -103,7 +94,6 @@ function TerminalIntro({ onComplete }) {
       >
         SKIP INTRO <span>↗</span>
       </button>
-
     </div>
   )
 }
